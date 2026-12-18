@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olimáter · Materiais de Construção em Leiria (Milagres)</title>
+<meta name="description" content="Olimáter — materiais de construção em Milagres, Leiria, desde 1980. Cimentos Secil, colas Kerakoll, tijolos, blocos, telhas, isolamentos e saneamento. Transporte e descarga em obra.">
+<link rel="canonical" href="https://www.olimater.pt/">
+<meta name="theme-color" content="#102a56">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Olimáter · Materiais de Construção em Leiria">
+<meta property="og:description" content="Armazém de materiais de construção em Milagres, Leiria, desde 1980. Stock permanente, marcas portuguesas e entrega em obra.">
+<meta property="og:image" content="https://www.olimater.pt/img/fotos/hero-estaleiro.jpg">
+<link rel="preload" as="image" href="img/fotos/hero-estaleiro.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HardwareStore","name":"Olimáter – Materiais e Construção, Lda.","url":"https://www.olimater.pt/","image":"https://www.olimater.pt/img/fotos/hero-estaleiro.jpg","logo":"https://www.olimater.pt/img/logo.png","telephone":"+351244851061","email":"olimater@sapo.pt","foundingDate":"1980","address":{"@type":"PostalAddress","streetAddress":"Rua Nossa Senhora de Fátima, 336, Casal dos Maios","postalCode":"2415-015","addressLocality":"Milagres, Leiria","addressCountry":"PT"},"areaServed":"Leiria","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"14:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"13:00"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#102a56; --navy-2:#0a1a38; --ink:#16233b; --muted:#5a6680;
+    --line:#dde4ef; --paper:#f2f6fb; --white:#fff;
+    --sand:#8dbaff; --sand-2:#17479a; --grey:#8791a5; --blue:#17479a;
+    --radius:14px; --max:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:Montserrat,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .eyebrow{font:600 .78rem/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sand-2);display:flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font:600 .95rem Montserrat,sans-serif;text-decoration:none;border:2px solid transparent;transition:.2s;cursor:pointer}
+  .btn-sand{background:var(--sand);color:var(--navy-2)}
+  .btn-sand:hover{transform:translateY(-1px)}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-2)}
+
+  /* topbar */
+  .topbar{background:var(--navy-2);color:#c9d0e0;font-size:.85rem}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+  .topbar a{text-decoration:none;color:#fff}
+  .topbar .links{display:flex;gap:22px;flex-wrap:wrap}
+  .status{display:inline-flex;align-items:center;gap:8px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#9aa3b5}
+  .dot.open{background:#4cd07d;box-shadow:0 0 0 4px rgba(76,208,125,.18)}
+  .dot.closed{background:#e86a5a}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+  header.site .logo img{height:46px;width:auto}
+  nav.main{display:flex;gap:30px;align-items:center}
+  nav.main a{text-decoration:none;font:600 .95rem Montserrat,sans-serif;color:var(--navy)}
+  nav.main a:not(.btn):hover{color:var(--sand-2)}
+  nav.main a.btn{color:#fff;padding:11px 20px}
+  .burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+  .burger span{display:block;width:24px;height:2px;background:var(--navy);margin:5px auto;transition:.2s}
+
+  /* hero */
+  .hero{position:relative;color:#fff;overflow:hidden;background:var(--navy-2);min-height:clamp(620px,calc(100vh - 116px),900px);display:flex;flex-direction:column}
+  .hero .bg{position:absolute;inset:0;background:url(img/fotos/hero-estaleiro.jpg) 62% 45%/cover;animation:kb 20s ease-out both}
+  @keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+  .hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:
+      linear-gradient(90deg,rgba(14,22,44,.95) 0%,rgba(14,22,44,.85) 38%,rgba(14,22,44,.35) 62%,rgba(14,22,44,.05) 82%),
+      linear-gradient(0deg,rgba(14,22,44,.8) 0%,rgba(14,22,44,0) 25%)}
+  .hero .wrap{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:48px;padding-bottom:40px;width:100%}
+  .hero .content{max-width:800px}
+  .hero .content p.lead{max-width:560px}
+  .hero h1{font-size:clamp(2.8rem,5.4vw,4.9rem);font-weight:900;letter-spacing:-.035em;line-height:.95;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+  .hero h1 em{font-style:normal;color:var(--sand);display:block}
+  .hero p.lead{font-size:1.15rem;color:#dfe5f1;max-width:520px;margin:22px 0 30px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .hero .btn{padding:17px 28px;font-size:1rem}
+  .hero-eyebrow{color:var(--sand);margin-bottom:18px}
+  .partner-pill{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--navy);border-radius:999px;padding:8px 18px 8px 8px;font:600 .82rem Montserrat,sans-serif;margin-bottom:20px;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+  .partner-pill .lg{background:var(--paper);border-radius:999px;padding:8px 14px;display:flex;gap:14px;align-items:center}
+  .partner-pill img{height:17px;width:auto}
+  .partner-pill img.secil{height:22px}
+  .stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18);background:rgba(14,22,44,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .stats div{padding:18px 28px;border-left:1px solid rgba(255,255,255,.12)}
+  .stats div:first-child{border-left:0}
+  .stats b{display:block;font:800 2rem Montserrat,sans-serif;color:#fff;letter-spacing:-.02em}
+  .stats b small{font-size:1rem;color:var(--sand);margin-left:2px}
+  .stats span{color:#c4cce0;font-size:.9rem}
+  .scroll-cue{position:absolute;right:32px;bottom:120px;z-index:2;writing-mode:vertical-rl;font:600 .72rem Montserrat,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);text-decoration:none;display:flex;align-items:center;gap:12px}
+  .scroll-cue::after{content:"";width:1px;height:60px;background:linear-gradient(rgba(255,255,255,.8),transparent)}
+
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  section{padding:110px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:800;color:var(--navy);margin-top:14px;max-width:720px}
+  .sec-head p{color:var(--muted);max-width:420px}
+
+  /* marcas */
+  #marcas{background:var(--white)}
+  .featured{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+  .feat{position:relative;border-radius:22px;padding:40px;min-height:320px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:#fff;border:1px solid var(--line);color:var(--ink);transition:.3s}
+  .feat:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(29,45,82,.5)}
+  .feat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px}
+  .feat .tag{align-self:flex-start;padding:7px 14px;border-radius:999px;font:700 .75rem Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff}
+  .feat .logo-big{height:110px;display:flex;align-items:center;margin:28px 0 18px}
+  .feat .logo-big img{max-height:100%;max-width:85%;width:auto}
+  .feat p{max-width:440px;color:var(--muted)}
+  .feat.kerakoll{background:linear-gradient(135deg,#fff 55%,#eef7ea)}
+  .feat.kerakoll::before,.feat.kerakoll .tag{background:#5aaf3a}
+  .feat.kerakoll .logo-big img{height:62px}
+  .feat.secil{background:linear-gradient(135deg,#fff 55%,#e9eef8)}
+  .feat.secil::before,.feat.secil .tag{background:#1d3f8a}
+  .feat.secil .logo-big img{height:110px}
+  .brand-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:22px}
+  .group{border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--paper)}
+  .group h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--sand-2);margin-bottom:16px;font-weight:700}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;font:700 1.05rem Montserrat,sans-serif;color:var(--navy);transition:.2s}
+  .chip.logo{display:flex;align-items:center;justify-content:center;padding:10px 16px;height:58px}
+  .chip.logo img{max-height:36px;max-width:150px;width:auto}
+  .chip.logo img[src$=".jpg"]{mix-blend-mode:multiply}
+  .chip.logo img[src*="leiriviga"]{filter:brightness(.45) saturate(1.5)}
+  .chip:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 8px 20px -10px rgba(29,45,82,.4)}
+  .wall{position:relative;overflow:hidden;padding:10px 0 18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .wall-track{display:flex;width:max-content;animation:scroll 60s linear infinite}
+  .wall:hover .wall-track{animation-play-state:paused}
+  .wall .tile{flex:0 0 210px;height:118px;margin-right:18px;background:#fff;border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;padding:16px 18px;font:800 1.1rem Montserrat,sans-serif;color:var(--navy);transition:.25s}
+  .wall .tile:hover{border-color:var(--navy);transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(29,45,82,.5)}
+  .wall .tile img{max-width:100%;max-height:60px;width:auto;height:auto;object-fit:contain}
+  .wall .tile img[src$=".jpg"]{mix-blend-mode:multiply}
+  .wall .tile img[src*="leiriviga"]{filter:brightness(.45) saturate(1.5)}
+  .wall .tile.dark{background:var(--navy);border-color:var(--navy)}
+  .wall-label{display:flex;justify-content:space-between;align-items:center;margin:40px 0 16px;color:var(--muted);font-size:.9rem}
+  .wall-label b{font:700 .8rem Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+
+  /* materiais */
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .cat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+  .cat .ph{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--line)}
+  .cat .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .cat:hover .ph img{transform:scale(1.06)}
+  .cat .ph .ico{position:absolute;left:18px;bottom:-22px}
+  .cat .body{padding:34px 24px 24px;display:flex;flex-direction:column;gap:12px}
+  .cat .ph{overflow:visible}.cat .ph .clip{position:absolute;inset:0;overflow:hidden}
+  .cat:hover{border-color:var(--navy);box-shadow:0 18px 40px -24px rgba(29,45,82,.45);transform:translateY(-3px)}
+  .cat .ico{width:48px;height:48px;border-radius:12px;background:var(--navy);display:grid;place-items:center;color:var(--sand);box-shadow:0 0 0 4px #fff}
+  .cat h3{font-size:1.25rem;color:var(--navy);font-weight:700}
+  .cat ul{list-style:none;color:var(--muted);font-size:.93rem;display:grid;gap:5px}
+  .cat li::before{content:"— ";color:var(--sand-2)}
+  .service{margin-top:22px;background:linear-gradient(90deg,rgba(20,32,61,.97) 0%,rgba(20,32,61,.85) 50%,rgba(20,32,61,.2) 100%),url(img/fotos/camiao.jpg) 30% 60%/cover var(--navy);min-height:260px;color:#fff;border-radius:22px;padding:40px 44px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+  .service .ico{width:72px;height:72px;border-radius:18px;background:var(--sand);display:grid;place-items:center;color:var(--navy-2)}
+  .service h3{font-size:1.7rem;font-weight:800}
+  .service p{color:#c3cbdd;margin-top:6px}
+
+  /* sobre */
+  #sobre{background:var(--white)}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+  .about .text p{color:var(--muted);margin-bottom:16px;font-size:1.05rem}
+  .about .text p strong{color:var(--ink)}
+  .about-ph{margin-top:28px;border-radius:20px;aspect-ratio:16/10;object-fit:cover;width:100%;height:auto}
+  .gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px}
+  .gallery figure{position:relative;border-radius:18px;overflow:hidden;margin:0}
+  .gallery figure:first-child{grid-row:span 2}
+  .gallery figure.wide{grid-column:span 2}
+  .gallery figure.prod{background:#e9eef6}
+  .gallery figure.prod img{object-fit:contain;padding:18px 18px 44px}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .gallery figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--navy);font:700 .85rem Montserrat,sans-serif;padding:8px 12px;border-radius:8px}
+  .timeline{border-left:2px solid var(--line);padding-left:30px;display:grid;gap:34px}
+  .tl{position:relative}
+  .tl::before{content:"";position:absolute;left:-38px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--sand);box-shadow:0 0 0 5px #fff}
+  .tl b{font:800 2rem Montserrat,sans-serif;color:var(--navy)}
+  .tl p{color:var(--muted);margin-top:4px}
+
+  /* contactos */
+  .contact{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px}
+  .panel h3{font-size:1.5rem;color:var(--navy);font-weight:800;margin-bottom:22px}
+  form{display:grid;gap:14px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{font:600 .8rem Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:grid;gap:6px}
+  input,textarea,select{font:inherit;font-size:1rem;text-transform:none;letter-spacing:0;color:var(--ink);padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);width:100%}
+  input:focus,textarea:focus,select:focus{outline:2px solid var(--navy);outline-offset:1px;background:#fff}
+  textarea{min-height:120px;resize:vertical}
+  .form-note{font-size:.82rem;color:var(--muted)}
+  .info{display:grid;gap:22px}
+  .info-item{display:flex;gap:16px;align-items:flex-start}
+  .info-item .ico{flex:0 0 44px;height:44px;border-radius:12px;background:var(--paper);display:grid;place-items:center;color:var(--navy)}
+  .info-item small{display:block;font:600 .75rem Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
+  .info-item a,.info-item span{font-weight:600;text-decoration:none;color:var(--navy);font-size:1.05rem}
+  .hours{width:100%;border-collapse:collapse;font-size:.95rem}
+  .hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+  .hours td:last-child{text-align:right;color:var(--muted)}
+  .hours tr.today td{color:var(--navy);font-weight:700}
+  .map{margin-top:22px;border-radius:22px;overflow:hidden;border:1px solid var(--line);height:360px}
+  .map iframe{width:100%;height:100%;border:0;filter:grayscale(.3)}
+
+  footer{background:var(--navy-2);color:#aeb8cf;padding:60px 0 30px;font-size:.92rem}
+  footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+  footer .brand{font:800 1.8rem Montserrat,sans-serif;color:#fff}
+  footer .brand small{display:block;font:500 .9rem Inter,sans-serif;color:#aeb8cf;margin-top:4px;letter-spacing:0}
+  footer h4{font:700 .78rem Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin-bottom:14px}
+  footer a{text-decoration:none;color:#fff}
+  footer ul{list-style:none;display:grid;gap:8px}
+  footer .legal{display:flex;justify-content:space-between;padding-top:24px;flex-wrap:wrap;gap:10px;font-size:.82rem}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1000px){
+    .about,.contact{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stats div:nth-child(3){border-left:0}
+    .stats div{border-top:1px solid rgba(255,255,255,.12)}
+    .cats{grid-template-columns:1fr 1fr}
+    .brand-groups{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:760px){
+    section{padding:76px 0}
+    .topbar .hide-sm{display:none}
+    nav.main{position:fixed;inset:76px 0 auto 0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:10px 24px 24px;border-bottom:1px solid var(--line);transform:translateY(-160%);visibility:hidden;transition:transform .3s,visibility 0s .3s;z-index:-1}
+    nav.main.open{transform:none;visibility:visible;transition:transform .3s}
+    nav.main a{padding:14px 0;border-bottom:1px solid var(--line)}
+    nav.main a.btn{margin-top:14px;justify-content:center;border:0}
+    .burger{display:block}
+    header.site .logo img{height:38px}
+    .featured{grid-template-columns:1fr}
+    .feat{padding:30px 26px 30px 34px;min-height:240px}
+    .feat .logo-big{height:80px}
+    .feat.kerakoll .logo-big img{height:44px}
+    .feat.secil .logo-big img{height:80px}
+    .hero .bg{background-position:60% 30%}
+    .hero::before{background:linear-gradient(180deg,rgba(14,22,44,.1) 0%,rgba(14,22,44,.35) 25%,rgba(14,22,44,.9) 55%,rgba(14,22,44,.97) 100%)}
+    .hero .wrap{justify-content:flex-end;padding-top:250px;padding-bottom:36px}
+    .hero h1{font-size:2.7rem}
+    .stats div{padding:16px 20px}
+    .stats b{font-size:1.5rem}
+    .scroll-cue{display:none}
+    .partner-pill{font-size:.72rem}
+    .wall .tile{flex-basis:160px;height:96px;padding:12px}
+    .wall .tile img{max-height:44px}
+    .wall-track{animation-duration:45s}
+    .hero-eyebrow{font-size:.66rem;letter-spacing:.08em}
+    .hero-eyebrow::before{display:none}
+    .cats{grid-template-columns:1fr}
+    .service{grid-template-columns:1fr;padding:30px;text-align:left;background:linear-gradient(rgba(20,32,61,.9),rgba(20,32,61,.9)),url(img/fotos/camiao.jpg) center/cover}
+    .gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 170px 160px}
+    .gallery figure:first-child{grid-column:span 2;grid-row:auto}
+    .row2{grid-template-columns:1fr}
+    .panel{padding:26px}
+    footer .cols{grid-template-columns:1fr}
+  }
+
+  /* ===== tema azul e branco (estilo fino) ===== */
+  h1,h2,h3,.display{letter-spacing:-.01em}
+  .topbar{background:var(--navy-2);color:#b9c6de}
+  header.site{background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+  nav.main a{color:var(--navy);font-weight:500;letter-spacing:.02em}
+  nav.main a:not(.btn):hover{color:var(--blue)}
+  nav.main a.btn{color:#fff}
+  .btn{border-radius:2px;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;font-weight:600}
+  .btn-sand{background:#fff;color:var(--navy)}
+  .btn-sand:hover{background:#e6efff}
+  .btn-navy{background:var(--blue);color:#fff}
+  .btn-navy:hover{background:var(--navy)}
+  .btn-dark{background:var(--navy-2);color:#fff}
+  .btn-dark:hover{background:#000}
+  .hero .btn{padding:17px 30px;font-size:.82rem}
+  .hero .btn-sand{background:var(--blue);color:#fff}
+  .hero .btn-sand:hover{background:#1f5cc0}
+  .hero .bg{filter:saturate(.8) brightness(.9)}
+  .hero::before{background:linear-gradient(90deg,rgba(8,22,48,.94) 0%,rgba(8,22,48,.8) 40%,rgba(8,22,48,.3) 66%,rgba(8,22,48,.05) 85%),linear-gradient(0deg,rgba(8,22,48,.85) 0%,rgba(8,22,48,0) 25%)}
+  .hero h1{font-weight:300;letter-spacing:-.02em;line-height:1.02;font-size:clamp(2.6rem,5vw,4.5rem)}
+  .hero .wrap{padding-top:34px;padding-bottom:30px}
+  .hero h1 strong{font-weight:700}
+  .hero h1 em{font-weight:700;color:var(--sand)}
+  .hero p.lead{color:#d8e2f3;font-weight:300}
+  .partner-pill{border-radius:2px}
+  .partner-pill .lg{border-radius:2px}
+  .stats{background:rgba(8,22,48,.55)}
+  .stats b{font-weight:600}
+  .stats.one{grid-template-columns:1fr}
+  .stats.one div{border:0;padding-left:max(24px,calc((100% - 1200px)/2 + 24px));display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .sec-head h2{font-weight:300}
+  .sec-head h2 strong{font-weight:700;color:var(--blue)}
+  .pillars{background:var(--blue);color:#fff;padding:100px 0}
+  .pillars .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+  .pill-intro h2{font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:300;line-height:1.15;color:#fff}
+  .pill-intro h2 strong{font-weight:700}
+  .pill-intro p{margin:20px 0 30px;color:#dce8ff;font-weight:300;font-size:1.05rem}
+  .pill-intro .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .pill-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px 40px}
+  .pill svg{color:#fff;margin-bottom:14px}
+  .pill h3{font-size:1.1rem;font-weight:600;color:#fff}
+  .pill small{display:block;color:#b8d2ff;font-size:.88rem;margin:3px 0 10px}
+  .pill p{color:#dce8ff;font-size:.93rem;font-weight:300}
+  .feat,.group,.chip,.wall .tile,.cat,.cat .ico,.service,.service .ico,.gallery figure,.about-ph,.panel,.map,.info-item .ico{border-radius:4px}
+  .feat .tag,.gallery figcaption{border-radius:2px}
+  .wall .tile{border-color:var(--line)}
+  .cat h3,.tl b,.panel h3{font-weight:600}
+  .cat .ico{background:var(--blue);color:#fff}
+  .cat li::before{color:var(--blue)}
+  .cat:hover,.chip:hover,.wall .tile:hover{border-color:var(--blue)}
+  .service .ico{background:var(--blue);color:#fff}
+  .tl::before{background:var(--blue)}
+  .hours tr.today td{color:var(--blue)}
+  .info-item .ico{color:var(--blue)}
+  input:focus,textarea:focus,select:focus{outline-color:var(--blue)}
+  #sobre h2 strong{color:var(--blue)}
+  footer{border-top:3px solid var(--blue)}
+  footer h4{color:var(--sand)}
+  footer .legal a{color:var(--sand)}
+  /* revisão: acessibilidade, menu ativo, barra de ações no telemóvel */
+  :focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--navy);padding:10px 16px;z-index:100;font-weight:600}
+  .skip:focus{left:8px}
+  header.site{transition:box-shadow .25s}
+  header.site.scrolled{box-shadow:0 8px 24px -16px rgba(10,26,56,.45)}
+  nav.main a:not(.btn){position:relative;padding:6px 0}
+  nav.main a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+  nav.main a:not(.btn):hover::after,nav.main a.active::after{transform:scaleX(1)}
+  nav.main a.active{color:var(--blue)}
+  .info-item a:hover{color:var(--blue);text-decoration:underline}
+  footer a:hover{text-decoration:underline}
+  .form-note a{color:var(--blue)}
+  .route{display:inline-flex;margin-top:6px;font-size:.9rem !important;color:var(--blue) !important}
+  .mbar{display:none}
+  @media (max-width:1000px){.pillars .wrap{grid-template-columns:1fr;gap:50px}}
+  @media (max-width:760px){
+    .hero::before{background:linear-gradient(180deg,rgba(8,22,48,.1) 0%,rgba(8,22,48,.35) 25%,rgba(8,22,48,.9) 55%,rgba(8,22,48,.97) 100%)}
+    .pillars{padding:70px 0}
+    .pill-grid{grid-template-columns:1fr;gap:34px}
+    nav.main a:not(.btn){padding:14px 0}
+    nav.main a:not(.btn)::after{display:none}
+    .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -8px 24px -12px rgba(10,26,56,.5);transform:translateY(110%);transition:transform .3s}
+    .mbar.show{transform:none}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px 10px calc(16px + env(safe-area-inset-bottom));font:600 .8rem Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#fff;background:var(--navy-2)}
+    .mbar a+a{background:var(--blue)}
+    footer{padding-bottom:90px}
+  }
+  @media (prefers-reduced-motion:reduce){.wall-track,.hero .bg{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#marcas">Saltar para o conteúdo</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="status"><i class="dot" id="dot"></i><span id="status-text">Horário: seg–sex 8h–19h · sáb 8h–13h</span></span>
+    <div class="links">
+      <a href="tel:+351244851061">244 851 061</a>
+      <a href="tel:+351936568838" class="hide-sm">936 568 838</a>
+      <a href="mailto:olimater@sapo.pt" class="hide-sm">olimater@sapo.pt</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#topo" class="logo" aria-label="Olimáter — início"><img src="img/logo.png" alt="Olimáter — materiais e construção, Lda" width="1248" height="362"></a>
+    <nav class="main" id="nav">
+      <a href="#marcas">Marcas</a>
+      <a href="#materiais">Materiais</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contactos">Contactos</a>
+      <a href="#orcamento" class="btn btn-navy">Pedir orçamento</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero" style="padding:0">
+  <div class="bg" role="img" aria-label="Empilhador a carregar paletes de tijolo num camião, no estaleiro"></div>
+  <div class="wrap">
+    <div class="content">
+      <div class="partner-pill"><span class="lg"><img src="img/marcas/kerakoll.svg" alt="Kerakoll"></span>Parceiro oficial Kerakoll</div>
+      <div class="eyebrow hero-eyebrow">Armazém de materiais de construção · Milagres, Leiria</div>
+      <h1>Materiais de <strong>construção</strong>. <em>Tudo num só sítio.</em></h1>
+      <p class="lead">Cimento, areia, brita, tijolo, telha, colas, isolamentos e saneamento — em stock, das melhores marcas, com entrega e descarga na sua obra.</p>
+      <div class="ctas">
+        <a href="#orcamento" class="btn btn-sand">Pedir orçamento →</a>
+        <a href="tel:+351244851061" class="btn btn-ghost">Ligar 244 851 061</a>
+      </div>
+    </div>
+  </div>
+  <a href="#marcas" class="scroll-cue hide-sm">Descobrir</a>
+  <div class="stats one">
+    <div><b>Entrega</b><span>transporte e descarga em obra</span></div>
+  </div>
+</section>
+
+
+<!-- PORQUÊ A OLIMÁTER -->
+<section class="pillars" id="porque">
+  <div class="wrap">
+    <div class="pill-intro reveal">
+      <h2>O material certo, <strong>na hora certa</strong>, na sua obra.</h2>
+      <p>Desde 1980 que servimos construtores, empreiteiros e particulares da região de Leiria. Somos um armazém de materiais — não construímos: fornecemos quem constrói.</p>
+      <div class="ctas"><a href="#sobre" class="btn btn-dark">A nossa história</a><a href="#orcamento" class="btn btn-sand">Pedir orçamento</a></div>
+    </div>
+    <div class="pill-grid">
+      <div class="pill reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg><h3>Stock permanente</h3><small>Pronto a levantar.</small><p>Cimento, agregados, tijolo, telha e isolamentos sempre em armazém — sem esperas para começar ou continuar a obra.</p></div>
+      <div class="pill reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><h3>Aconselhamento técnico</h3><small>Quem sabe, ajuda.</small><p>Ajudamos a escolher o produto e a quantidade certa para cada aplicação, do assentamento ao isolamento.</p></div>
+      <div class="pill reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg><h3>Entrega e descarga</h3><small>Na sua obra.</small><p>Camião próprio com grua: levamos os materiais até si e descarregamos onde for preciso.</p></div>
+      <div class="pill reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.7 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><h3>Marcas de confiança</h3><small>Qualidade portuguesa.</small><p>Trabalhamos com fábricas portuguesas de referência — Secil, Kerakoll, Prelis, Artebel e muitas mais.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAS -->
+<section id="marcas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">As nossas marcas</div>
+        <h2>Trabalhamos com <strong>quem faz bem.</strong></h2>
+      </div>
+      <p>Trabalhamos sobretudo com marcas e fábricas portuguesas — da região de Leiria e de todo o país — para que a obra fique bem feita à primeira.</p>
+    </div>
+
+    <div class="featured">
+      <article class="feat kerakoll reveal">
+        <span class="tag">Parceiro oficial</span>
+        <div>
+          <div class="logo-big"><img src="img/marcas/kerakoll.svg" alt="Kerakoll"></div>
+          <p>Colas, argamassas e sistemas de assentamento de cerâmica. A Olimáter é parceira da marca — aconselhamos o produto certo para cada aplicação.</p>
+        </div>
+      </article>
+      <article class="feat secil reveal">
+        <span class="tag">Cimentos</span>
+        <div>
+          <div class="logo-big"><img src="img/marcas/secil.svg" alt="Secil"></div>
+          <p>Cimento cinza, cimento branco e cimento cola. Qualidade portuguesa para estruturas, rebocos e assentamentos.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="brand-groups">
+      <div class="group reveal"><h3>Tijolos</h3><div class="chips"><span class="chip logo" title="Prelis"><img src="img/marcas/prelis.png" alt="Prelis"></span><span class="chip">Cerâmica do Alto</span><span class="chip">Cerâmica do Liz</span></div></div>
+      <div class="group reveal"><h3>Blocos e vigas</h3><div class="chips"><span class="chip logo" title="Leiriviga"><img src="img/marcas/leiriviga.svg" alt="Leiriviga"></span><span class="chip logo" title="Prosari"><img src="img/marcas/prosari.png" alt="Prosari"></span><span class="chip logo" title="Artebel"><img src="img/marcas/artebel.png" alt="Artebel"></span></div></div>
+      <div class="group reveal"><h3>Telhas</h3><div class="chips"><span class="chip logo" title="JCS · J. Coelho da Silva"><img src="img/marcas/jcs.jpg" alt="JCS · J. Coelho da Silva"></span><span class="chip logo" title="Umbelino Monteiro"><img src="img/marcas/umbelino-monteiro.png" alt="Umbelino Monteiro"></span><span class="chip">Margon</span></div></div>
+    </div>
+
+    <div class="wall-label reveal"><b>Todas as marcas</b><span>Não encontra a sua? Pergunte-nos.</span></div>
+    <div class="wall reveal" id="wall"></div>
+  </div>
+</section>
+
+<!-- MATERIAIS -->
+<section id="materiais">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Materiais</div>
+        <h2>Da fundação <strong>ao telhado.</strong></h2>
+      </div>
+      <p>Uma amostra do que temos em armazém. Se precisa de algo que não está na lista, ligue-nos — arranjamos.</p>
+    </div>
+    <div class="cats" id="cats"></div>
+
+    <div class="service reveal">
+      <div class="ico"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+      <div>
+        <h3>Transporte e descarga na obra</h3>
+        <p>Levamos os materiais até si, na região de Leiria. Diga-nos o que precisa e onde — tratamos do resto.</p>
+      </div>
+      <a href="#orcamento" class="btn btn-sand">Pedir entrega</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria" style="padding-top:0">
+  <div class="wrap">
+    <div class="gallery reveal">
+      <figure><img src="img/fotos/g-tijolo.jpg" alt="Tijolo cerâmico furado" loading="lazy"><figcaption>Tijolo cerâmico</figcaption></figure>
+      <figure class="wide"><img src="img/fotos/g-telha-lusa.jpg" alt="Cobertura em telha lusa Umbelino Monteiro" loading="lazy"><figcaption>Telha lusa · Umbelino Monteiro</figcaption></figure>
+      <figure class="prod"><img src="img/fotos/g-bloco-artebel.png" alt="Bloco de betão Artebel" loading="lazy"><figcaption>Bloco de betão · Artebel</figcaption></figure>
+      <figure><img src="img/fotos/agregados.jpg" alt="Montes de areia e brita" loading="lazy"><figcaption>Areia e brita</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap about">
+    <div class="text reveal">
+      <div class="eyebrow">Sobre nós</div>
+      <h2 style="font-size:clamp(2rem,4vw,3.2rem);color:var(--navy);font-weight:300;margin:14px 0 26px">Uma casa de família, <strong>feita com obra.</strong></h2>
+      <p>A <strong>Olimáter – Materiais e Construção, Lda.</strong> nasceu em Milagres, Leiria, da evolução natural de um pequeno negócio criado em 1980 por <strong>Joaquim de Oliveira António</strong>.</p>
+      <p>O que começou como um pequeno armazém de comércio e transporte de materiais cresceu com os clientes — mais produtos, mais marcas e um serviço cada vez mais completo.</p>
+      <p>Hoje apresentamos <strong>soluções integradas</strong> para a construção, com a mesma postura de sempre: prudente, próxima e de confiança.</p>
+      <img class="about-ph" src="img/fotos/obra.jpg" alt="Moradias portuguesas com telha cerâmica" loading="lazy" width="1400" height="933">
+    </div>
+    <div class="timeline reveal">
+      <div class="tl"><b>1980</b><p>Joaquim de Oliveira António abre um pequeno armazém de comércio e transporte de materiais de construção, em Milagres.</p></div>
+      <div class="tl"><b>Anos 90</b><p>O negócio cresce e diversifica-se: começa a atividade de construção e promoção imobiliária.</p></div>
+      <div class="tl"><b>2000</b><p>Nasce a Olimáter, mais especializada e com um leque alargado de produtos e marcas.</p></div>
+      <div class="tl"><b>Hoje</b><p>Mais de 20 marcas, armazém em Casal dos Maios e entrega em obra em toda a região.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTOS -->
+<section id="contactos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Contactos</div>
+        <h2>Peça o seu <strong>orçamento.</strong></h2>
+      </div>
+      <p>Envie-nos a lista de materiais e a localidade da obra. Respondemos rápido — ou passe pelo armazém.</p>
+    </div>
+    <div class="contact">
+      <div class="panel reveal" id="orcamento">
+        <h3>Pedido de orçamento</h3>
+        <form id="form">
+          <div class="row2">
+            <label>Nome<input name="nome" required autocomplete="name"></label>
+            <label>Telefone<input name="tel" type="tel" required autocomplete="tel"></label>
+          </div>
+          <div class="row2">
+            <label>Localidade da obra<input name="local" placeholder="ex.: Leiria, Marrazes…"></label>
+            <label>Precisa de entrega?<select name="entrega"><option>Sim, com descarga</option><option>Não, levanto no armazém</option><option>Ainda não sei</option></select></label>
+          </div>
+          <label>Materiais e quantidades<textarea name="msg" required placeholder="ex.: 20 sacos de cimento Secil, 2 m³ de areia, cola Kerakoll H40…"></textarea></label>
+          <button class="btn btn-navy" type="submit" style="justify-self:start">Enviar pedido →</button>
+          <p class="form-note">Ao enviar, abre o seu email com o pedido já preenchido para olimater@sapo.pt. Os seus dados servem apenas para responder ao pedido. Prefere falar? Ligue <a href="tel:+351244851061">244 851 061</a>.</p>
+        </form>
+      </div>
+      <div class="panel reveal">
+        <div class="info">
+          <div class="info-item"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+            <div><small>Telefone</small><a href="tel:+351244851061">244 851 061</a><br><a href="tel:+351936568838">936 568 838</a></div></div>
+          <div class="info-item"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
+            <div><small>Email</small><a href="mailto:olimater@sapo.pt">olimater@sapo.pt</a></div></div>
+          <div class="info-item"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><small>Armazém</small><span>Rua Nossa Senhora de Fátima, 336<br>Casal dos Maios, 2415-015 Milagres · Leiria</span><br><a class="route" href="https://www.google.com/maps/dir/?api=1&destination=Olim%C3%A1ter%2C+Rua+Nossa+Senhora+de+F%C3%A1tima+336%2C+2415-015+Milagres" target="_blank" rel="noopener">Como chegar →</a></div></div>
+          <table class="hours" id="hours" aria-label="Horário"></table>
+        </div>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Mapa — Olimáter, Casal dos Maios, Milagres" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Olim%C3%A1ter%2C+Rua+Nossa+Senhora+de+F%C3%A1tima+336%2C+2415-015+Milagres&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand">olimáter<small>materiais e construção, Lda · desde 1980</small></div>
+        <p style="margin-top:18px;max-width:340px">Materiais de construção em Milagres, Leiria. Parceiro Kerakoll e revendedor Secil.</p>
+      </div>
+      <div><h4>Contactos</h4><ul><li><a href="tel:+351244851061">244 851 061</a></li><li><a href="tel:+351936568838">936 568 838</a></li><li><a href="mailto:olimater@sapo.pt">olimater@sapo.pt</a></li></ul></div>
+      <div><h4>Horário</h4><ul><li>Seg–Sex · 8h–13h / 14h–19h</li><li>Sábado · 8h–13h</li><li>Domingo · fechado</li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="y"></span> Olimáter – Materiais e Construção, Lda. · <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações</a></span><span>Rua N.ª Sr.ª de Fátima 336, Casal dos Maios · 2415-015 Leiria · Fotos: Unsplash e marcas representadas</span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a href="tel:+351244851061">Ligar</a><a href="#orcamento">Pedir orçamento</a></div>
+
+<script>
+// Marcas (do site atual) — [nome, ficheiro do logo em img/marcas/ ou null]
+const brands=[["Kerakoll","kerakoll.svg"],["Secil","secil.svg"],["Prelis","prelis.png"],["Cerâmica do Alto",null],["Cerâmica do Liz",null],["Leiriviga","leiriviga.svg"],["Prosari","prosari.png"],["Artebel","artebel.png"],["JCS · Coelho da Silva","jcs.jpg"],["Umbelino Monteiro","umbelino-monteiro.png"],["Margon",null],["Lena",null],["Maxical","maxical.png"],["Spyro",null],["Chagas","chagas.svg"],["Danosa","danosa.svg"],["Dakota","dakota.png"],["Tecnovite","tecnovite.svg"],["Isolar","isolar.png"],["Barreirinhas","barreirinhas.png"],["Lilmaq",null],["Soudal",null],["Primefix","primefix.png","dark"],["Eurofoam",null]];
+const wt=brands.map(([n,f,c])=>f?`<div class="tile ${c||''}" title="${n}"><img src="img/marcas/${f}" alt="${n}" loading="lazy"></div>`:`<div class="tile">${n}</div>`).join('');
+document.getElementById('wall').innerHTML=`<div class="wall-track">${wt}${wt.replace(/<div class="tile/g,'<div aria-hidden="true" class="tile')}</div>`;
+
+// Categorias de materiais
+const I={
+ layers:'<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+ bag:'<path d="M6 3h12l2 6v12H4V9z"/><path d="M4 9h16"/>',
+ brick:'<rect x="2" y="4" width="20" height="16" rx="1"/><path d="M2 12h20M12 4v8M7 12v8M17 12v8"/>',
+ roof:'<path d="M3 12 12 4l9 8"/><path d="M5 10v10h14V10"/>',
+ bar:'<path d="M4 20 20 4M8 20 20 8M4 16 16 4"/>',
+ pipe:'<path d="M2 8h12a4 4 0 0 1 4 4v10"/><path d="M2 14h8a2 2 0 0 1 2 2v6"/>',
+ shield:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18"/>',
+ path:'<path d="M4 22 8 2M20 22 16 2M12 6v2M12 12v2M12 18v2"/>'};
+const cats=[
+ ["Agregados","layers",["Areia","Brita e pó de pedra","Tout-venant","Leca"],"agregados"],
+ ["Cimentos, cal e colas","bag",["Cimento Secil cinza e branco","Cimento cola e refratário","Colas Kerakoll (H40)","Cal viva, hidráulica e agrícola"],"cimentos"],
+ ["Alvenaria e estrutura","brick",["Tijolos (incl. refratário e forno)","Blocos de cimento","Vigas, lintéis e abobadilha","Betumes"],"alvenaria"],
+ ["Coberturas e impermeabilização","roof",["Telhas","Telas (alumínio, xisto…)","Produtos impermeabilizantes","Ventiladores de chaminé"],"coberturas"],
+ ["Ferro e fixação","bar",["Ferro e estribos","Malha sol","Pregos","Redes (sombreira, fibra de vidro)"],"ferro"],
+ ["Águas e saneamento","pipe",["Tubos PVC e de drenagem","Acessórios PVC (curvas, T, Y)","Caixas e tampas de esgoto","Manilhas, caneletes e grelhas"],"saneamento"],
+ ["Isolamento","shield",["Esferovite azul (XPS) e branco","Lã de rocha","Manta geotêxtil","Caixas de estore"],"isolamento"],
+ ["Exterior e jardim","path",["Pavimentos em cimento","Lancil","Garrafeira e capeamento","Grelhas de barro decorativas"],"exterior"]];
+document.getElementById('cats').innerHTML=cats.map(([t,ic,l,ph])=>`<article class="cat reveal"><div class="ph"><div class="clip"><img src="img/fotos/${ph}.jpg" alt="${t}" loading="lazy" width="900" height="600"></div><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[ic]}</svg></div></div><div class="body"><h3>${t}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+
+// Horário + aberto agora (hora de Lisboa)
+const H=[["Domingo",[]],["Segunda",[[8,13],[14,19]]],["Terça",[[8,13],[14,19]]],["Quarta",[[8,13],[14,19]]],["Quinta",[[8,13],[14,19]]],["Sexta",[[8,13],[14,19]]],["Sábado",[[8,13]]]];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'}));
+const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const fmt=r=>r.length?r.map(([a,b])=>`${String(a).padStart(2,'0')}:00–${b}:00`).join(' · '):'Fechado';
+document.getElementById('hours').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr class="${i===d?'today':''}"><td>${H[i][0]}</td><td>${fmt(H[i][1])}</td></tr>`).join('');
+const open=H[d][1].some(([a,b])=>h>=a&&h<b);
+document.getElementById('dot').className='dot '+(open?'open':'closed');
+document.getElementById('status-text').textContent=open?'Aberto agora · até às '+H[d][1].find(([a,b])=>h>=a&&h<b)[1]+':00':'Fechado agora · '+(d!==0&&h<8?'abre hoje às 8:00':d===6||d===0?'abre segunda às 8:00':(h<14&&H[d][1].length>1?'reabre às 14:00':'abre amanhã às 8:00'));
+document.getElementById('y').textContent=new Date().getFullYear();
+
+// Formulário → email
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const body=`Nome: ${f.get('nome')}\nTelefone: ${f.get('tel')}\nLocalidade da obra: ${f.get('local')||'-'}\nEntrega: ${f.get('entrega')}\n\nMateriais:\n${f.get('msg')}`;
+  location.href='mailto:olimater@sapo.pt?subject='+encodeURIComponent('Pedido de orçamento — '+f.get('nome'))+'&body='+encodeURIComponent(body);
+});
+
+// Menu móvel
+const nav=document.getElementById('nav'),bg=document.getElementById('burger');
+bg.onclick=()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+
+// Revelar ao fazer scroll
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Cabeçalho com sombra, secção ativa no menu e barra de ações no telemóvel
+const hd=document.querySelector('header.site'),mb=document.getElementById('mbar'),ct=document.getElementById('contactos');
+const links=[...nav.querySelectorAll('a[href^="#"]:not(.btn)')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const onScroll=()=>{
+  const y=scrollY;hd.classList.toggle('scrolled',y>10);
+  mb.classList.toggle('show',y>500&&ct.getBoundingClientRect().top>innerHeight*.6);
+  let cur=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+  links.forEach((a,i)=>a.classList.toggle('active',i===cur));
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
